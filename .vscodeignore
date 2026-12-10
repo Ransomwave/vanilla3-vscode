@@ -1,0 +1,6 @@
+Vanilla*/**
+build.mjs
+mapping.json
+*.vsix
+.gitignore
+*.zip

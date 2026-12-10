@@ -1,0 +1,6 @@
+# Generated from the local Vanilla pack; not redistributable under its current licence
+icons/
+themes/
+Vanilla*/
+*.vsix
+*.zip

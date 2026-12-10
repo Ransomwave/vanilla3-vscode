@@ -1,0 +1,29 @@
+{
+	"name": "vanilla3-icons",
+	"displayName": "Vanilla 3 Icons",
+	"description": "Roblox-flavoured file icon theme built from your local copy of the Vanilla 3 icon pack.",
+	"version": "0.1.0",
+	"publisher": "local",
+	"private": true,
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"iconThemes": [
+			{ "id": "vanilla3-colourful", "label": "Vanilla 3: Colourful", "path": "./themes/colourful.json" },
+			{ "id": "vanilla3-mono", "label": "Vanilla 3: Mono", "path": "./themes/mono.json" },
+			{ "id": "vanilla3-mono-blue", "label": "Vanilla 3: Mono Blue", "path": "./themes/mono-blue.json" },
+			{ "id": "vanilla3-mono-green", "label": "Vanilla 3: Mono Green", "path": "./themes/mono-green.json" },
+			{ "id": "vanilla3-mono-purple", "label": "Vanilla 3: Mono Purple", "path": "./themes/mono-purple.json" },
+			{ "id": "vanilla3-mono-red", "label": "Vanilla 3: Mono Red", "path": "./themes/mono-red.json" },
+			{ "id": "vanilla3-mono-yellow", "label": "Vanilla 3: Mono Yellow", "path": "./themes/mono-yellow.json" }
+		]
+	},
+	"scripts": {
+		"build": "node build.mjs",
+		"package": "npx --yes @vscode/vsce package --skip-license --allow-missing-repository"
+	}
+}
